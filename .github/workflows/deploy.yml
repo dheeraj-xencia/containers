@@ -26,8 +26,6 @@ jobs:
         env:
           MONGODB_INITDB_USERNAME: root
           MONGODB_INITDB_PASSWORD: example
-        ports:
-          - 27017:27017
     steps:
       - name: Get Code
         uses: actions/checkout@v3
