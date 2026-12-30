@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - master
       - dev
 env:
   CACHE_KEY: node-deps
@@ -15,7 +16,7 @@ jobs:
       image: node:18
     env:
       MONGODB_CONNECTION_PROTOCOL: mongodb+srv
-      MONGODB_CLUSTER_ADDRESS: cluster0.ntrwp.mongodb.net
+      MONGODB_CLUSTER_ADDRESS: cluster0.mkumhda.mongodb.net
       MONGODB_USERNAME: ${{ secrets.MONGODB_USERNAME }}
       MONGODB_PASSWORD: ${{ secrets.MONGODB_PASSWORD }}
       PORT: 8080
